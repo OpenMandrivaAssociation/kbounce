@@ -46,6 +46,7 @@ new walls to decrease the size of the active field.
 %files -f kbounce.lang
 %{_bindir}/kbounce
 %{_datadir}/applications/org.kde.kbounce.desktop
+%{_datadir}/config.kcfg/kbounce.kcfg
 %{_datadir}/metainfo/org.kde.kbounce.appdata.xml
 %{_datadir}/kbounce
 %{_iconsdir}/*/*/apps/kbounce*
