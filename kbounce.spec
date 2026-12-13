@@ -29,6 +29,7 @@ BuildRequires:	cmake(KF6Completion)
 BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KF6KIO)
 BuildRequires:	cmake(KF6DocTools)
+BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:	cmake(KDEGames6)
 
 %rename plasma6-kbounce
